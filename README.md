@@ -1,0 +1,2 @@
+# Hospital-Performance-Optimisation-and-Patient-Outcomes-Analysis
+This project utilised SQL to perform integrated analysis across clinical and financial data, filtered by year to track trends. It identified key health patterns based on demographics like ag, pinpointed high-cost conditions (Length of Stay), and flagged billing differences by doctor and insurance provider. This was then visualised on Power BI.
